@@ -6,7 +6,7 @@ public class Solution extends VersionControl {
 
         int ans = 0;
         
-        int l =0;
+        int l =1;
         int r = n;
 
         while(l < r){
